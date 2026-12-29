@@ -83,10 +83,10 @@
 ### 💻 GitHub Repositories
 | Repository | Highlights | Stack |
 | :--- | :--- | :--- |
-| [**SignalRChatApp_Api**](https://github.com/devrajmahato/SignalRChatApp_Api) | Real-time ASP.NET Core (`.NET 9`) Web API & SignalR Hub for bi-directional messaging, live notifications, and user presence. | `C#` · `.NET 9` · `SignalR` · `Web API` |
+| [**SignalRChatApp_Api**](https://github.com/devrajmahato/SignalRChatApp_Api) | Real-time ASP.NET Core (`.NET 8`) Web API & SignalR Hub for bi-directional messaging, live notifications, and user presence. | `C#` · `.NET 8` · `SignalR` · `Web API` |
 | [**signalrchatapp-frontend**](https://github.com/devrajmahato/signalrchatapp-frontend) | React client powered by `@microsoft/signalr` for instant messaging and real-time state sync. | `React.js` · `SignalR` · `JavaScript` |
 | [**notepad-app**](https://github.com/devrajmahato/notepad-app) | Offline-first Notepad PWA & Android APK featuring live Markdown preview, search, categories, and backup. | `JavaScript` · `PWA` · `Android` |
-| [**portfolio**](https://github.com/devrajmahato/portfolio) | Developer portfolio built with React, Tailwind CSS, Framer Motion, and Vite ([Live Site](https://me.cheersbroadcast.in/)). | `React.js` · `Tailwind CSS` · `Vite` |
+| [**portfolio**](https://github.com/devrajmahato/portfolio) | Developer portfolio built with React, Tailwind CSS, and Vite ([Live Site](https://me.cheersbroadcast.in/)). | `React.js` · `Tailwind CSS` · `Vite` |
 
 ---
 
